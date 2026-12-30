@@ -1,0 +1,67 @@
+{
+  "arch": "efficientnet_b0",
+  "model_file_mb": 16.39,
+  "n_test": 3105,
+  "accuracy": 0.9945,
+  "precision_macro": 0.995,
+  "recall_macro": 0.9958,
+  "f1_macro": 0.9954,
+  "precision_weighted": 0.9946,
+  "recall_weighted": 0.9945,
+  "f1_weighted": 0.9945,
+  "top_confusions": [
+    {
+      "true": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+      "pred": "Tomato_Bacterial_spot",
+      "count": 5
+    },
+    {
+      "true": "Tomato_Late_blight",
+      "pred": "Potato___Late_blight",
+      "count": 2
+    },
+    {
+      "true": "Tomato_Bacterial_spot",
+      "pred": "Tomato_Septoria_leaf_spot",
+      "count": 2
+    },
+    {
+      "true": "Tomato_Spider_mites_Two_spotted_spider_mite",
+      "pred": "Tomato__Target_Spot",
+      "count": 2
+    },
+    {
+      "true": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+      "pred": "Tomato_Early_blight",
+      "count": 1
+    }
+  ],
+  "model_comparison": [
+    {
+      "model": "efficientnet_b0",
+      "params_M": 4.03,
+      "model_size_MB": 16.39,
+      "val_acc": 0.9952,
+      "test_acc": 0.9945,
+      "test_precision_macro": 0.995,
+      "test_recall_macro": 0.9958,
+      "test_f1_macro": 0.9954,
+      "test_f1_weighted": 0.9945,
+      "train_time_min": NaN,
+      "cpu_latency_ms": 18.1
+    },
+    {
+      "model": "baseline_cnn",
+      "params_M": 1.18,
+      "model_size_MB": 4.73,
+      "val_acc": 0.9643,
+      "test_acc": 0.9655,
+      "test_precision_macro": 0.9666,
+      "test_recall_macro": 0.9698,
+      "test_f1_macro": 0.9678,
+      "test_f1_weighted": 0.9656,
+      "train_time_min": 25.62,
+      "cpu_latency_ms": 34.7
+    }
+  ]
+}

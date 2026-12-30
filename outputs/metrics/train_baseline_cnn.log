@@ -1,0 +1,15 @@
+/Users/adityaanilpatil/plant-disease-detection/src/train.py:125: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:214.)
+  weights=torch.as_tensor(sample_w, dtype=torch.double),
+[baseline_cnn] device=mps train=14427 val=3106 classes=15 smoke=False
+[baseline_cnn] train 1/8 tr_loss=1.3466 tr_acc=0.5706 va_loss=1.2464 va_acc=0.5805 lr=1.00e-03 (168.1s)
+[baseline_cnn] train 2/8 tr_loss=0.7886 tr_acc=0.7501 va_loss=0.7138 va_acc=0.7595 lr=9.62e-04 (191.0s)
+[baseline_cnn] train 3/8 tr_loss=0.5275 tr_acc=0.8323 va_loss=0.4773 va_acc=0.8310 lr=8.54e-04 (188.4s)
+[baseline_cnn] train 4/8 tr_loss=0.4144 tr_acc=0.8680 va_loss=0.3354 va_acc=0.8921 lr=6.91e-04 (190.2s)
+[baseline_cnn] train 5/8 tr_loss=0.3343 tr_acc=0.8921 va_loss=0.2996 va_acc=0.9018 lr=5.00e-04 (193.2s)
+[baseline_cnn] train 6/8 tr_loss=0.2660 tr_acc=0.9165 va_loss=0.1714 va_acc=0.9482 lr=3.09e-04 (191.7s)
+[baseline_cnn] train 7/8 tr_loss=0.2225 tr_acc=0.9301 va_loss=0.1405 va_acc=0.9633 lr=1.46e-04 (201.6s)
+[baseline_cnn] train 8/8 tr_loss=0.1919 tr_acc=0.9428 va_loss=0.1260 va_acc=0.9643 lr=3.81e-05 (212.7s)
+[baseline_cnn] best val_acc=0.9643 (phase train) in 1537.1s -> /Users/adityaanilpatil/plant-disease-detection/outputs/metrics/history_baseline_cnn.json
+Published best model: baseline_cnn val_acc=0.9643 -> /Users/adityaanilpatil/plant-disease-detection/models/best_model.pt
+  candidate baseline_cnn_best.pt: val_acc=0.9643
+  candidate efficientnet_b0_best.pt: val_acc=0.4583

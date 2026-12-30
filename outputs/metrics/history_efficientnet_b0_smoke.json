@@ -1,0 +1,47 @@
+{
+  "summary": {
+    "arch": "efficientnet_b0",
+    "params_trainable": 4026763,
+    "smoke": true,
+    "device": "mps",
+    "best": {
+      "val_acc": 0.4583333333333333,
+      "val_loss": 2.328508734703064,
+      "epoch": 1,
+      "phase": "finetune"
+    },
+    "total_seconds": 14.117173194885254,
+    "config": {
+      "head_epochs": 1,
+      "ft_epochs": 1,
+      "head_lr": 0.001,
+      "ft_lr": 0.00015,
+      "ft_head_lr": 0.0005,
+      "weight_decay": 0.0001,
+      "patience": 2,
+      "batch_size": 32
+    }
+  },
+  "history": [
+    {
+      "phase": "head",
+      "epoch": 1,
+      "train_loss": 2.656049648920695,
+      "train_acc": 0.11979166666666667,
+      "val_loss": 2.5598828395207724,
+      "val_acc": 0.22916666666666666,
+      "lr": 0.001,
+      "seconds": 7.30992317199707
+    },
+    {
+      "phase": "finetune",
+      "epoch": 1,
+      "train_loss": 2.4527659813563027,
+      "train_acc": 0.2552083333333333,
+      "val_loss": 2.328508734703064,
+      "val_acc": 0.4583333333333333,
+      "lr": 0.0005,
+      "seconds": 6.557153940200806
+    }
+  ]
+}

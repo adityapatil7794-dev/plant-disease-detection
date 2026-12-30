@@ -1,0 +1,166 @@
+{
+  "correct": [
+    {
+      "path": "Tomato_healthy/bae543d4-d61d-45e6-aa0c-eaf45af53456___GH_HL Leaf 349.JPG",
+      "true": "Tomato_healthy",
+      "pred": "Tomato_healthy",
+      "confidence": 0.9999405145645142,
+      "top3": [
+        {
+          "class": "Tomato_healthy",
+          "prob": 0.9999405145645142
+        },
+        {
+          "class": "Tomato_Spider_mites_Two_spotted_spider_mite",
+          "prob": 2.738689727266319e-05
+        },
+        {
+          "class": "Tomato__Target_Spot",
+          "prob": 1.4103618013905361e-05
+        }
+      ]
+    },
+    {
+      "path": "Tomato_Septoria_leaf_spot/d086f972-4637-49e5-99cb-57cc43ec0146___Matt.S_CG 7452.JPG",
+      "true": "Tomato_Septoria_leaf_spot",
+      "pred": "Tomato_Septoria_leaf_spot",
+      "confidence": 0.9998900890350342,
+      "top3": [
+        {
+          "class": "Tomato_Septoria_leaf_spot",
+          "prob": 0.9998900890350342
+        },
+        {
+          "class": "Tomato__Target_Spot",
+          "prob": 7.921738142613322e-05
+        },
+        {
+          "class": "Tomato_Leaf_Mold",
+          "prob": 2.884685636672657e-05
+        }
+      ]
+    },
+    {
+      "path": "Tomato__Tomato_YellowLeaf__Curl_Virus/79a7c962-7360-413b-bbfd-099bf13e147e___YLCV_NREC 2256.JPG",
+      "true": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+      "pred": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+      "confidence": 0.9999948740005493,
+      "top3": [
+        {
+          "class": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+          "prob": 0.9999948740005493
+        },
+        {
+          "class": "Tomato_Leaf_Mold",
+          "prob": 3.2705243029340636e-06
+        },
+        {
+          "class": "Tomato_Spider_mites_Two_spotted_spider_mite",
+          "prob": 1.5912439721432747e-06
+        }
+      ]
+    },
+    {
+      "path": "Tomato__Tomato_YellowLeaf__Curl_Virus/4ec2fa28-9621-4a7b-96c4-25df7208f684___UF.GRC_YLCV_Lab 03166.JPG",
+      "true": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+      "pred": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+      "confidence": 0.999940037727356,
+      "top3": [
+        {
+          "class": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+          "prob": 0.999940037727356
+        },
+        {
+          "class": "Tomato_Late_blight",
+          "prob": 1.69911563716596e-05
+        },
+        {
+          "class": "Potato___healthy",
+          "prob": 1.2006037650280632e-05
+        }
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "path": "Tomato_Spider_mites_Two_spotted_spider_mite/2bc44ebe-0c50-4e13-b174-c7af34098ed9___Com.G_SpM_FL 9399.JPG",
+      "true": "Tomato_Spider_mites_Two_spotted_spider_mite",
+      "pred": "Tomato__Target_Spot",
+      "confidence": 0.9971965551376343,
+      "top3": [
+        {
+          "class": "Tomato__Target_Spot",
+          "prob": 0.9971965551376343
+        },
+        {
+          "class": "Tomato_Spider_mites_Two_spotted_spider_mite",
+          "prob": 0.0027913241647183895
+        },
+        {
+          "class": "Tomato_Septoria_leaf_spot",
+          "prob": 7.717617336311378e-06
+        }
+      ]
+    },
+    {
+      "path": "Potato___Late_blight/cba4be0b-2554-4a9e-8dd0-94cbb2467388___RS_LB 3335.JPG",
+      "true": "Potato___Late_blight",
+      "pred": "Tomato_Late_blight",
+      "confidence": 0.9889808893203735,
+      "top3": [
+        {
+          "class": "Tomato_Late_blight",
+          "prob": 0.9889808893203735
+        },
+        {
+          "class": "Potato___Late_blight",
+          "prob": 0.010976233519613743
+        },
+        {
+          "class": "Tomato_Early_blight",
+          "prob": 4.168586019659415e-05
+        }
+      ]
+    },
+    {
+      "path": "Tomato__Tomato_YellowLeaf__Curl_Virus/737b87f3-b7df-49e2-8434-4e1cf0756a21___UF.GRC_YLCV_Lab 08491.JPG",
+      "true": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+      "pred": "Tomato_Bacterial_spot",
+      "confidence": 0.9341747164726257,
+      "top3": [
+        {
+          "class": "Tomato_Bacterial_spot",
+          "prob": 0.934174656867981
+        },
+        {
+          "class": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+          "prob": 0.0645836666226387
+        },
+        {
+          "class": "Tomato_Early_blight",
+          "prob": 0.0006738120573572814
+        }
+      ]
+    },
+    {
+      "path": "Tomato_Early_blight/9305f21d-4558-49ae-b831-a7a1a4d399c2___RS_Erly.B 7417.JPG",
+      "true": "Tomato_Early_blight",
+      "pred": "Tomato_Late_blight",
+      "confidence": 0.9337073564529419,
+      "top3": [
+        {
+          "class": "Tomato_Late_blight",
+          "prob": 0.9337074756622314
+        },
+        {
+          "class": "Potato___Late_blight",
+          "prob": 0.036697886884212494
+        },
+        {
+          "class": "Tomato_Early_blight",
+          "prob": 0.029404278844594955
+        }
+      ]
+    }
+  ]
+}

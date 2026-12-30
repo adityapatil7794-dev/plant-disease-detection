@@ -1,0 +1,64 @@
+{
+  "dataset_dir": "/Users/adityaanilpatil/Downloads/PlantVillage",
+  "ignored_folders": [
+    "PlantVillage"
+  ],
+  "num_classes": 15,
+  "total_images": 20638,
+  "per_class": {
+    "Tomato__Tomato_YellowLeaf__Curl_Virus": 3208,
+    "Tomato_Bacterial_spot": 2127,
+    "Tomato_Late_blight": 1909,
+    "Tomato_Septoria_leaf_spot": 1771,
+    "Tomato_Spider_mites_Two_spotted_spider_mite": 1676,
+    "Tomato_healthy": 1591,
+    "Pepper__bell___healthy": 1478,
+    "Tomato__Target_Spot": 1404,
+    "Potato___Early_blight": 1000,
+    "Potato___Late_blight": 1000,
+    "Tomato_Early_blight": 1000,
+    "Pepper__bell___Bacterial_spot": 997,
+    "Tomato_Leaf_Mold": 952,
+    "Tomato__Tomato_mosaic_virus": 373,
+    "Potato___healthy": 152
+  },
+  "class_imbalance": {
+    "min": 152,
+    "max": 3208,
+    "ratio_max_min": 21.11
+  },
+  "corrupt_files": [],
+  "exact_duplicate_images": 14,
+  "exact_duplicate_groups": 14,
+  "near_duplicate_groups": 14,
+  "near_duplicate_images": 28,
+  "near_duplicate_examples": [
+    [
+      "Tomato_Late_blight/1a69b38b-c4eb-42c4-9584-bcb14fb8db0c___GHLB2 Leaf 9011.JPG",
+      "Tomato_Late_blight/2c47b891-3c97-48f1-a2cc-5aa53d3a1148___GHLB2 Leaf 9011.JPG"
+    ],
+    [
+      "Tomato_Late_blight/3fae9c64-18f0-4a67-9f97-554248bb1bed___GHLB_PS Leaf 24 Day 16.jpg",
+      "Tomato_Late_blight/5de6da85-f8c4-48c4-b463-3e6bd78884cc___GHLB_PS Leaf 24 Day 16.jpg"
+    ],
+    [
+      "Tomato_Late_blight/48c55974-9fe9-4f4b-94f7-c8cd127d1e05___GHLB_PS Leaf 23.7 Day 13.jpg",
+      "Tomato_Late_blight/bd4f09bd-ee85-4ab1-bce0-8cde3fdd7f1b___GHLB_PS Leaf 23.7 Day 13.jpg"
+    ],
+    [
+      "Tomato_Late_blight/5688ea99-c949-41d0-bbab-9cbf0ffb8bcd___GHLB2 Leaf 8677.JPG",
+      "Tomato_Late_blight/e20107e7-137f-400e-817f-5dc4c58e5d70___GHLB2 Leaf 8677.JPG"
+    ],
+    [
+      "Tomato_Late_blight/5f21282c-e2ef-4c4a-ace1-b5701fe7effc___GHLB2 Leaf 8999.JPG",
+      "Tomato_Late_blight/e5d707cd-077c-43af-bda9-6138e516ff51___GHLB2 Leaf 8999.JPG"
+    ]
+  ],
+  "image_sizes_top": {
+    "256x256": 20638
+  },
+  "image_modes": {
+    "RGB": 20637,
+    "RGBA": 1
+  }
+}
